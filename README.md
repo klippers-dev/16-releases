@@ -1,6 +1,6 @@
 # 16 by Klippers
 
-16 is a film player for Windows that lets friends watch together in sync. Created by Karan Singh.
+16 is a film player for Windows that lets friends watch together in sync. Created by the Klippers team.
 
 Download the newest installer from [Releases](https://github.com/klippers-dev/16-releases/releases/latest). After that, 16 updates itself from inside the app.
 
