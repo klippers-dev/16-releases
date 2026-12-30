@@ -1,0 +1,11 @@
+{
+  "version": "0.2.5-beta.2",
+  "notes": "- Search your Library with Ctrl+K. Filter by source, see what is in progress and locate a missing file without clearing your place.\n- Continue watching uses shorter titles. The original file name and details stay in the Library.\n- Sharing explains who can watch. When you close 16 while a room is open, it warns you if guests may still need your PC.\n- Seeking in a shared film now looks up just the relevant pieces.\n- Subtitle search understands numbered episodes and lets you correct the show or season. A numbered film of a collection is found as a film.\n- The volume goes up to 125% for quiet films.\n- 16 opens MP2, CAF, WebM audio, E-AC-3 and raw H.264 and HEVC files too.\n- When a jump goes to a part of the film that is still on its way, 16 always says that it waits.\n- About opens your Library folder and bundled licences without displaying your personal folder path.",
+  "pub_date": "2026-12-30T03:54:17.540Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS3hZNjNXc2twWGtRYkV2QUhwbkhiQ3hNTWNIZ1E3bnFicENJZU1XbGQyYi9manZMaVVQNUJOL0N5dzdRbE1zQXZsYThyY3dyZjhkcTFzbkFjSWQ5QVZYY1JXWjkxcUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAyODU2CWZpbGU6MTZfMC4yLjUtYmV0YS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNS1iZXRhLjIKWkhYbWVaMnFzTDJGZEFPeHdGMHBYakVLc084VmtlMmxtZC9UWjBQZHpoM0FuM2Y5SWIwaFE3NUplM1k3ZXkyNklXWEdEbjNjSFVyK3lyMGthRXNBRFE9PQo=",
+      "url": "https://github.com/klippers-dev/16-releases/releases/download/v0.2.5-beta.2/16_0.2.5-beta.2_x64-setup.exe"
+    }
+  }
+}
